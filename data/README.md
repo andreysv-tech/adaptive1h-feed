@@ -1,6 +1,6 @@
 # Adaptive 1H data status
 
-Collection started: 2026-12-13T15:00:03.108Z / 2026-12-13T17:00:03+02:00
+Collection started: 2026-12-13T15:51:47.213Z / 2026-12-13T17:51:47+02:00
 Freshness must be checked at read time; OK is a collection-time result.
 
 | Asset | Exchange | 1m | 5m | 15m | 1h | 4h | 1d |

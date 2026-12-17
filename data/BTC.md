@@ -1,7 +1,7 @@
 # BTCUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-17T19:15:30.434Z; expires: 2026-12-17T19:17:26.981Z
+Captured: 2026-12-17T19:18:49.071Z; expires: 2026-12-17T19:20:42.984Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,15 +9,12 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=120&interval=1m&endTime=1797534927410
-Captured: 2026-12-17T19:15:27.941Z
-Last completed close: 2026-12-17T19:15:00.000Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=120&interval=1m&endTime=1797535123681
+Captured: 2026-12-17T19:18:44.541Z
+Last completed close: 2026-12-17T19:18:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
 |---|---:|---:|---:|---:|---:|---:|---|
-| 2026-12-17T18:21:00.000Z | 46291.89 | 46337.97 | 46291.35 | 46301.91 | 27.69737 | 21.34352 | yes |
-| 2026-12-17T18:22:00.000Z | 46301.91 | 46315 | 46291.27 | 46308.89 | 21.04664 | 12.30951 | yes |
-| 2026-12-17T18:23:00.000Z | 46308.89 | 46313.26 | 46230.02 | 46242.63 | 15.33281 | 7.82496 | yes |
 | 2026-12-17T18:24:00.000Z | 46242.74 | 46273.6 | 46130.88 | 46156.59 | 34.99305 | 16.00373 | yes |
 | 2026-12-17T18:25:00.000Z | 46156.59 | 46243.55 | 46156.59 | 46230.46 | 41.20567 | 9.62086 | yes |
 | 2026-12-17T18:26:00.000Z | 46230.46 | 46238.91 | 46183.18 | 46199.52 | 15.56479 | 10.66943 | yes |
@@ -69,11 +66,14 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T19:12:00.000Z | 46216.73 | 46217.89 | 46160.93 | 46180.52 | 21.71773 | 6.42646 | yes |
 | 2026-12-17T19:13:00.000Z | 46180.52 | 46195.07 | 46173.63 | 46189.14 | 23.53379 | 7.27203 | yes |
 | 2026-12-17T19:14:00.000Z | 46189.14 | 46190.26 | 46170.32 | 46180.28 | 17.90379 | 3.90798 | yes |
-| 2026-12-17T19:15:00.000Z | 46180.28 | 46250 | 46170.28 | 46250 | 39.21391 | 31.19915 | no |
+| 2026-12-17T19:15:00.000Z | 46180.28 | 46280.96 | 46170.28 | 46251.64 | 45.98102 | 35.48776 | yes |
+| 2026-12-17T19:16:00.000Z | 46251.64 | 46268.86 | 46238.33 | 46256.7 | 8.68103 | 7.13766 | yes |
+| 2026-12-17T19:17:00.000Z | 46256.7 | 46270.26 | 46206.78 | 46206.78 | 12.07598 | 6.55389 | yes |
+| 2026-12-17T19:18:00.000Z | 46206.79 | 46216.09 | 46200 | 46213.32 | 4.65721 | 3.97959 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=160&interval=5m&endTime=1797534927941
-Captured: 2026-12-17T19:15:28.488Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=160&interval=5m&endTime=1797535124541
+Captured: 2026-12-17T19:18:45.335Z
 Last completed close: 2026-12-17T19:15:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T19:00:00.000Z | 46200.73 | 46203.5 | 46124.96 | 46151.76 | 79.09287 | 52.86731 | yes |
 | 2026-12-17T19:05:00.000Z | 46151.76 | 46239 | 46151.76 | 46224.73 | 50.5805 | 40.36998 | yes |
 | 2026-12-17T19:10:00.000Z | 46224.73 | 46248.84 | 46160.93 | 46180.28 | 87.79132 | 32.51865 | yes |
-| 2026-12-17T19:15:00.000Z | 46180.28 | 46250 | 46170.28 | 46250 | 39.21391 | 31.19915 | no |
+| 2026-12-17T19:15:00.000Z | 46180.28 | 46280.96 | 46170.28 | 46212.57 | 71.63047 | 53.37549 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=160&interval=15m&endTime=1797534928488
-Captured: 2026-12-17T19:15:28.994Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=160&interval=15m&endTime=1797535125335
+Captured: 2026-12-17T19:18:46.131Z
 Last completed close: 2026-12-17T19:15:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T18:30:00.000Z | 46219.02 | 46311.86 | 46067 | 46096.53 | 254.61873 | 158.13414 | yes |
 | 2026-12-17T18:45:00.000Z | 46096.53 | 46238.51 | 46082.12 | 46200.72 | 245.66099 | 177.57149 | yes |
 | 2026-12-17T19:00:00.000Z | 46200.73 | 46248.84 | 46124.96 | 46180.28 | 217.46469 | 125.75594 | yes |
-| 2026-12-17T19:15:00.000Z | 46180.28 | 46250 | 46170.28 | 46250 | 39.21391 | 31.19915 | no |
+| 2026-12-17T19:15:00.000Z | 46180.28 | 46280.96 | 46170.28 | 46212.57 | 71.63047 | 53.37549 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=240&interval=1h&endTime=1797534928994
-Captured: 2026-12-17T19:15:29.503Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=240&interval=1h&endTime=1797535126131
+Captured: 2026-12-17T19:18:47.164Z
 Last completed close: 2026-12-17T19:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-17T19:00:00.000Z
 | 2026-12-17T16:00:00.000Z | 45536.51 | 45890 | 45476.7 | 45774.96 | 1004.95845 | 616.07846 | yes |
 | 2026-12-17T17:00:00.000Z | 45774.95 | 46408.57 | 45761.86 | 46287.8 | 1453.02128 | 866.36795 | yes |
 | 2026-12-17T18:00:00.000Z | 46287.79 | 46493.32 | 46067 | 46200.72 | 1117.94165 | 696.40622 | yes |
-| 2026-12-17T19:00:00.000Z | 46200.73 | 46255.88 | 46124.96 | 46255.88 | 257.53086 | 157.18342 | no |
+| 2026-12-17T19:00:00.000Z | 46200.73 | 46280.96 | 46124.96 | 46212.57 | 289.09516 | 179.13143 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=120&interval=4h&endTime=1797534929503
-Captured: 2026-12-17T19:15:30.016Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=120&interval=4h&endTime=1797535127164
+Captured: 2026-12-17T19:18:48.002Z
 Last completed close: 2026-12-17T16:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-17T16:00:00.000Z
 | 2026-12-17T04:00:00.000Z | 45107.17 | 45338.25 | 44922.97 | 45222.96 | 3117.48977 | 1951.61075 | yes |
 | 2026-12-17T08:00:00.000Z | 45222.96 | 45864.09 | 44795.89 | 45763.13 | 4927.09134 | 2761.61036 | yes |
 | 2026-12-17T12:00:00.000Z | 45763.13 | 46302.64 | 45064.89 | 45536.4 | 6759.24295 | 3636.15683 | yes |
-| 2026-12-17T16:00:00.000Z | 45536.51 | 46493.32 | 45476.7 | 46255.88 | 3833.50123 | 2336.08504 | no |
+| 2026-12-17T16:00:00.000Z | 45536.51 | 46493.32 | 45476.7 | 46211.1 | 3865.43663 | 2358.32118 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=80&interval=1d&endTime=1797534930017
-Captured: 2026-12-17T19:15:30.434Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=80&interval=1d&endTime=1797535128002
+Captured: 2026-12-17T19:18:49.071Z
 Last completed close: 2026-12-17T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-17T00:00:00.000Z
 | 2026-12-14T00:00:00.000Z | 47601.21 | 48031.87 | 45055 | 45740.22 | 23989.33283 | 12764.86164 | yes |
 | 2026-12-15T00:00:00.000Z | 45740.22 | 46185.45 | 43675 | 44306.35 | 43175.79552 | 21719.56187 | yes |
 | 2026-12-16T00:00:00.000Z | 44306.36 | 45239.99 | 42507 | 44038.03 | 34991.41692 | 18216.12299 | yes |
-| 2026-12-17T00:00:00.000Z | 44038.32 | 46493.32 | 43869.14 | 46255.88 | 23561.04911 | 13605.06086 | no |
+| 2026-12-17T00:00:00.000Z | 44038.32 | 46493.32 | 43869.14 | 46202.09 | 23593.54385 | 13627.29987 | no |
 
 Attempts: []

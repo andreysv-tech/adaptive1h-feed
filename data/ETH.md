@@ -1,7 +1,7 @@
 # ETHUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-17T19:15:30.386Z; expires: 2026-12-17T19:17:26.981Z
+Captured: 2026-12-17T19:18:49.073Z; expires: 2026-12-17T19:20:42.985Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,15 +9,12 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=120&interval=1m&endTime=1797534927410
-Captured: 2026-12-17T19:15:27.939Z
-Last completed close: 2026-12-17T19:15:00.000Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=120&interval=1m&endTime=1797535123683
+Captured: 2026-12-17T19:18:44.546Z
+Last completed close: 2026-12-17T19:18:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
 |---|---:|---:|---:|---:|---:|---:|---|
-| 2026-12-17T18:21:00.000Z | 1487.71 | 1489.41 | 1487.71 | 1488.91 | 502.2173 | 305.1845 | yes |
-| 2026-12-17T18:22:00.000Z | 1488.91 | 1489.14 | 1487.78 | 1488.21 | 301.9981 | 45.6624 | yes |
-| 2026-12-17T18:23:00.000Z | 1488.21 | 1488.27 | 1486.25 | 1486.26 | 184.3603 | 91.0885 | yes |
 | 2026-12-17T18:24:00.000Z | 1486.26 | 1487.08 | 1483.34 | 1483.45 | 677.4293 | 328.5662 | yes |
 | 2026-12-17T18:25:00.000Z | 1483.45 | 1486.45 | 1483.45 | 1486.38 | 369.6166 | 150.28 | yes |
 | 2026-12-17T18:26:00.000Z | 1486.37 | 1486.72 | 1485.28 | 1485.58 | 154.7694 | 68.8964 | yes |
@@ -69,11 +66,14 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T19:12:00.000Z | 1488.9 | 1489.1 | 1487.83 | 1488.98 | 299.372 | 89.6971 | yes |
 | 2026-12-17T19:13:00.000Z | 1488.99 | 1490.04 | 1488.99 | 1489.62 | 558.6288 | 179.8667 | yes |
 | 2026-12-17T19:14:00.000Z | 1489.61 | 1489.65 | 1488.87 | 1489.27 | 309.8648 | 99.5489 | yes |
-| 2026-12-17T19:15:00.000Z | 1489.26 | 1489.65 | 1488.77 | 1489.65 | 327.77 | 239.2505 | no |
+| 2026-12-17T19:15:00.000Z | 1489.26 | 1492.57 | 1488.77 | 1491.49 | 832.3587 | 579.893 | yes |
+| 2026-12-17T19:16:00.000Z | 1491.48 | 1492.44 | 1491.48 | 1492.13 | 131.3592 | 83.159 | yes |
+| 2026-12-17T19:17:00.000Z | 1492.14 | 1492.27 | 1490.42 | 1490.42 | 113.9121 | 18.7128 | yes |
+| 2026-12-17T19:18:00.000Z | 1490.4 | 1490.7 | 1490.39 | 1490.7 | 76.8083 | 56.9907 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=160&interval=5m&endTime=1797534927939
-Captured: 2026-12-17T19:15:28.441Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=160&interval=5m&endTime=1797535124546
+Captured: 2026-12-17T19:18:45.546Z
 Last completed close: 2026-12-17T19:15:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T19:00:00.000Z | 1487.6 | 1487.6 | 1484.2 | 1484.82 | 1699.2717 | 781.7582 | yes |
 | 2026-12-17T19:05:00.000Z | 1484.82 | 1488.48 | 1484.82 | 1488.14 | 1209.2703 | 571.4514 | yes |
 | 2026-12-17T19:10:00.000Z | 1488.14 | 1490.15 | 1487.83 | 1489.27 | 2332.5088 | 831.5223 | yes |
-| 2026-12-17T19:15:00.000Z | 1489.26 | 1489.65 | 1488.77 | 1489.65 | 327.77 | 239.2505 | no |
+| 2026-12-17T19:15:00.000Z | 1489.26 | 1492.57 | 1488.77 | 1490.7 | 1154.4383 | 738.7555 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=160&interval=15m&endTime=1797534928441
-Captured: 2026-12-17T19:15:28.953Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=160&interval=15m&endTime=1797535125546
+Captured: 2026-12-17T19:18:46.340Z
 Last completed close: 2026-12-17T19:15:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T18:30:00.000Z | 1486.07 | 1495.23 | 1485.03 | 1487.23 | 4215.9402 | 2576.8514 | yes |
 | 2026-12-17T18:45:00.000Z | 1487.25 | 1491.29 | 1486.59 | 1487.6 | 2828.1311 | 1491.3729 | yes |
 | 2026-12-17T19:00:00.000Z | 1487.6 | 1490.15 | 1484.2 | 1489.27 | 5241.0508 | 2184.7319 | yes |
-| 2026-12-17T19:15:00.000Z | 1489.26 | 1492.33 | 1488.77 | 1491.93 | 611.7199 | 505.7723 | no |
+| 2026-12-17T19:15:00.000Z | 1489.26 | 1492.57 | 1488.77 | 1490.7 | 1154.4617 | 738.7789 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=240&interval=1h&endTime=1797534928953
-Captured: 2026-12-17T19:15:29.461Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=240&interval=1h&endTime=1797535126340
+Captured: 2026-12-17T19:18:47.135Z
 Last completed close: 2026-12-17T19:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-17T19:00:00.000Z
 | 2026-12-17T16:00:00.000Z | 1466.83 | 1484.6 | 1464.75 | 1480.86 | 15312.2261 | 8616.117 | yes |
 | 2026-12-17T17:00:00.000Z | 1480.86 | 1508.54 | 1480.21 | 1492.61 | 35944.4608 | 19573.3152 | yes |
 | 2026-12-17T18:00:00.000Z | 1492.6 | 1495.23 | 1483.34 | 1487.6 | 13759.2407 | 7194.7731 | yes |
-| 2026-12-17T19:00:00.000Z | 1487.6 | 1492.33 | 1484.2 | 1491.93 | 5852.7707 | 2690.5042 | no |
+| 2026-12-17T19:00:00.000Z | 1487.6 | 1492.57 | 1484.2 | 1490.7 | 6398.8679 | 2926.8662 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=120&interval=4h&endTime=1797534929461
-Captured: 2026-12-17T19:15:29.976Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=120&interval=4h&endTime=1797535127136
+Captured: 2026-12-17T19:18:48.004Z
 Last completed close: 2026-12-17T16:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-17T16:00:00.000Z
 | 2026-12-17T04:00:00.000Z | 1397.23 | 1410.47 | 1393.28 | 1407.22 | 45687.2994 | 24497.883 | yes |
 | 2026-12-17T08:00:00.000Z | 1407.22 | 1442.62 | 1400.92 | 1434.62 | 84864.6211 | 47930.3306 | yes |
 | 2026-12-17T12:00:00.000Z | 1434.62 | 1494.83 | 1433.03 | 1466.84 | 122649.0051 | 60979.2533 | yes |
-| 2026-12-17T16:00:00.000Z | 1466.83 | 1508.54 | 1464.75 | 1492.24 | 70916.8352 | 38086.3839 | no |
+| 2026-12-17T16:00:00.000Z | 1466.83 | 1508.54 | 1464.75 | 1490.7 | 71414.7955 | 38311.0715 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=80&interval=1d&endTime=1797534929976
-Captured: 2026-12-17T19:15:30.386Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=80&interval=1d&endTime=1797535128004
+Captured: 2026-12-17T19:18:49.073Z
 Last completed close: 2026-12-17T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-17T00:00:00.000Z
 | 2026-12-14T00:00:00.000Z | 1469.86 | 1490.31 | 1366.64 | 1384.6 | 312168.4167 | 154493.1267 | yes |
 | 2026-12-15T00:00:00.000Z | 1384.6 | 1422.93 | 1351.2 | 1381.24 | 369875.9517 | 191050.3878 | yes |
 | 2026-12-16T00:00:00.000Z | 1381.22 | 1414.79 | 1304.55 | 1360.46 | 369734.0796 | 182905.2067 | yes |
-| 2026-12-17T00:00:00.000Z | 1360.45 | 1508.54 | 1355.77 | 1492.24 | 384491.5082 | 203244.2791 | no |
+| 2026-12-17T00:00:00.000Z | 1360.45 | 1508.54 | 1355.77 | 1490.7 | 384986.1718 | 203465.67 | no |
 
 Attempts: []

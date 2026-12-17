@@ -1,7 +1,7 @@
 # SOLUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-17T19:15:30.417Z; expires: 2026-12-17T19:17:26.982Z
+Captured: 2026-12-17T19:18:49.072Z; expires: 2026-12-17T19:20:42.985Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,15 +9,12 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=120&interval=1m&endTime=1797534927414
-Captured: 2026-12-17T19:15:27.947Z
-Last completed close: 2026-12-17T19:15:00.000Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=120&interval=1m&endTime=1797535123680
+Captured: 2026-12-17T19:18:44.544Z
+Last completed close: 2026-12-17T19:18:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
 |---|---:|---:|---:|---:|---:|---:|---|
-| 2026-12-17T18:21:00.000Z | 58.29 | 58.35 | 58.29 | 58.32 | 1004.817 | 425.633 | yes |
-| 2026-12-17T18:22:00.000Z | 58.32 | 58.32 | 58.26 | 58.27 | 1044.919 | 230.129 | yes |
-| 2026-12-17T18:23:00.000Z | 58.27 | 58.28 | 58.18 | 58.19 | 2339.786 | 867.22 | yes |
 | 2026-12-17T18:24:00.000Z | 58.19 | 58.23 | 58.09 | 58.09 | 5540.852 | 2657.154 | yes |
 | 2026-12-17T18:25:00.000Z | 58.09 | 58.21 | 58.09 | 58.18 | 1667.551 | 969.847 | yes |
 | 2026-12-17T18:26:00.000Z | 58.18 | 58.19 | 58.12 | 58.13 | 884.712 | 707.29 | yes |
@@ -69,11 +66,14 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T19:12:00.000Z | 57.87 | 57.9 | 57.85 | 57.88 | 2471.499 | 1200.095 | yes |
 | 2026-12-17T19:13:00.000Z | 57.88 | 57.89 | 57.85 | 57.87 | 1693.648 | 754.226 | yes |
 | 2026-12-17T19:14:00.000Z | 57.87 | 57.87 | 57.84 | 57.85 | 4621.323 | 1497.947 | yes |
-| 2026-12-17T19:15:00.000Z | 57.86 | 57.88 | 57.85 | 57.88 | 909.647 | 813.229 | no |
+| 2026-12-17T19:15:00.000Z | 57.86 | 58.07 | 57.85 | 58.06 | 7625.119 | 5185.489 | yes |
+| 2026-12-17T19:16:00.000Z | 58.05 | 58.07 | 58.04 | 58.06 | 2070.539 | 1445.851 | yes |
+| 2026-12-17T19:17:00.000Z | 58.06 | 58.07 | 58.03 | 58.03 | 1359.216 | 459.937 | yes |
+| 2026-12-17T19:18:00.000Z | 58.03 | 58.08 | 58.03 | 58.07 | 1145.182 | 984.553 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=160&interval=5m&endTime=1797534927947
-Captured: 2026-12-17T19:15:28.486Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=160&interval=5m&endTime=1797535124544
+Captured: 2026-12-17T19:18:45.549Z
 Last completed close: 2026-12-17T19:15:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T19:00:00.000Z | 57.92 | 57.92 | 57.74 | 57.8 | 19192.302 | 10707.023 | yes |
 | 2026-12-17T19:05:00.000Z | 57.8 | 57.94 | 57.8 | 57.9 | 6958.917 | 4713.866 | yes |
 | 2026-12-17T19:10:00.000Z | 57.89 | 57.94 | 57.84 | 57.85 | 13759.098 | 5728.993 | yes |
-| 2026-12-17T19:15:00.000Z | 57.86 | 57.88 | 57.85 | 57.88 | 909.647 | 813.229 | no |
+| 2026-12-17T19:15:00.000Z | 57.86 | 58.08 | 57.85 | 58.07 | 12253.918 | 8129.692 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=160&interval=15m&endTime=1797534928486
-Captured: 2026-12-17T19:15:28.997Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=160&interval=15m&endTime=1797535125549
+Captured: 2026-12-17T19:18:46.344Z
 Last completed close: 2026-12-17T19:15:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-17T19:15:00.000Z
 | 2026-12-17T18:30:00.000Z | 58.12 | 58.16 | 57.89 | 57.94 | 24421.817 | 7801.285 | yes |
 | 2026-12-17T18:45:00.000Z | 57.94 | 58.08 | 57.86 | 57.93 | 17230.487 | 8778.349 | yes |
 | 2026-12-17T19:00:00.000Z | 57.92 | 57.94 | 57.74 | 57.85 | 39910.317 | 21149.882 | yes |
-| 2026-12-17T19:15:00.000Z | 57.86 | 58.03 | 57.85 | 58.02 | 5327.335 | 4842.255 | no |
+| 2026-12-17T19:15:00.000Z | 57.86 | 58.08 | 57.85 | 58.06 | 12254.058 | 8129.692 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=240&interval=1h&endTime=1797534928997
-Captured: 2026-12-17T19:15:29.506Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=240&interval=1h&endTime=1797535126344
+Captured: 2026-12-17T19:18:47.308Z
 Last completed close: 2026-12-17T19:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-17T19:00:00.000Z
 | 2026-12-17T16:00:00.000Z | 57.15 | 57.81 | 57 | 57.63 | 65472.814 | 32082.595 | yes |
 | 2026-12-17T17:00:00.000Z | 57.62 | 58.65 | 57.6 | 58.35 | 164646.615 | 94838.109 | yes |
 | 2026-12-17T18:00:00.000Z | 58.35 | 58.52 | 57.86 | 57.93 | 81453.138 | 37569.978 | yes |
-| 2026-12-17T19:00:00.000Z | 57.92 | 58.03 | 57.74 | 58.02 | 45237.652 | 25992.137 | no |
+| 2026-12-17T19:00:00.000Z | 57.92 | 58.08 | 57.74 | 58.06 | 52164.375 | 29279.574 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=120&interval=4h&endTime=1797534929506
-Captured: 2026-12-17T19:15:30.008Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=120&interval=4h&endTime=1797535127308
+Captured: 2026-12-17T19:18:48.198Z
 Last completed close: 2026-12-17T16:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-17T16:00:00.000Z
 | 2026-12-17T04:00:00.000Z | 55.47 | 56.33 | 55.38 | 56.12 | 251174.421 | 139441.706 | yes |
 | 2026-12-17T08:00:00.000Z | 56.12 | 57.29 | 56 | 57.06 | 464001.108 | 269762.64 | yes |
 | 2026-12-17T12:00:00.000Z | 57.05 | 58.06 | 56.57 | 57.15 | 697413.427 | 385377.537 | yes |
-| 2026-12-17T16:00:00.000Z | 57.15 | 58.65 | 57 | 58.03 | 356927.661 | 190515.661 | no |
+| 2026-12-17T16:00:00.000Z | 57.15 | 58.65 | 57 | 58.07 | 363737.372 | 193770.686 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=80&interval=1d&endTime=1797534930008
-Captured: 2026-12-17T19:15:30.417Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=80&interval=1d&endTime=1797535128199
+Captured: 2026-12-17T19:18:49.072Z
 Last completed close: 2026-12-17T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-17T00:00:00.000Z
 | 2026-12-14T00:00:00.000Z | 57.46 | 58.3 | 54.62 | 55.88 | 3104409.673 | 1575079.804 | yes |
 | 2026-12-15T00:00:00.000Z | 55.89 | 56.7 | 54.65 | 54.89 | 3931074.517 | 1871831.852 | yes |
 | 2026-12-16T00:00:00.000Z | 54.89 | 56.22 | 52.97 | 54.21 | 2826467.637 | 1485653.887 | yes |
-| 2026-12-17T00:00:00.000Z | 54.22 | 58.65 | 54.01 | 58.02 | 2209457.884 | 1221321.01 | no |
+| 2026-12-17T00:00:00.000Z | 54.22 | 58.65 | 54.01 | 58.07 | 2215704.998 | 1224576.035 | no |
 
 Attempts: []

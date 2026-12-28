@@ -1,7 +1,7 @@
 # SOLUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-28T20:44:11.892Z; expires: 2026-12-28T20:46:07.347Z
+Captured: 2026-12-28T20:44:58.130Z; expires: 2026-12-28T20:46:54.733Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,8 +9,8 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=120&interval=1m&endTime=1798490647937
-Captured: 2026-12-28T20:44:08.616Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=120&interval=1m&endTime=1798490695218
+Captured: 2026-12-28T20:44:55.732Z
 Last completed close: 2026-12-28T20:44:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -69,11 +69,11 @@ Last completed close: 2026-12-28T20:44:00.000Z
 | 2026-12-28T20:41:00.000Z | 59.33 | 59.34 | 59.25 | 59.25 | 1721.209 | 134.797 | yes |
 | 2026-12-28T20:42:00.000Z | 59.26 | 59.27 | 59.23 | 59.25 | 494.139 | 312.454 | yes |
 | 2026-12-28T20:43:00.000Z | 59.25 | 59.27 | 59.24 | 59.25 | 248.203 | 188.07 | yes |
-| 2026-12-28T20:44:00.000Z | 59.26 | 59.26 | 59.24 | 59.25 | 150.455 | 8.818 | no |
+| 2026-12-28T20:44:00.000Z | 59.26 | 59.26 | 59.24 | 59.26 | 196.998 | 30.691 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=160&interval=5m&endTime=1798490648616
-Captured: 2026-12-28T20:44:09.291Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=160&interval=5m&endTime=1798490695732
+Captured: 2026-12-28T20:44:56.236Z
 Last completed close: 2026-12-28T20:40:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-28T20:40:00.000Z
 | 2026-12-28T20:25:00.000Z | 59.63 | 59.65 | 59.49 | 59.49 | 3492.167 | 1796.883 | yes |
 | 2026-12-28T20:30:00.000Z | 59.49 | 59.5 | 59.3 | 59.35 | 7062.651 | 2472.396 | yes |
 | 2026-12-28T20:35:00.000Z | 59.35 | 59.41 | 59.34 | 59.35 | 3307.904 | 1243.29 | yes |
-| 2026-12-28T20:40:00.000Z | 59.34 | 59.34 | 59.23 | 59.25 | 3112.478 | 721.702 | no |
+| 2026-12-28T20:40:00.000Z | 59.34 | 59.34 | 59.23 | 59.26 | 3159.021 | 743.575 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=160&interval=15m&endTime=1798490649291
-Captured: 2026-12-28T20:44:09.971Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=160&interval=15m&endTime=1798490696236
+Captured: 2026-12-28T20:44:56.749Z
 Last completed close: 2026-12-28T20:30:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-28T20:30:00.000Z
 | 2026-12-28T19:45:00.000Z | 59.18 | 59.26 | 59.08 | 59.22 | 15075.517 | 4829.024 | yes |
 | 2026-12-28T20:00:00.000Z | 59.23 | 59.64 | 59.22 | 59.48 | 31630.662 | 19277.513 | yes |
 | 2026-12-28T20:15:00.000Z | 59.48 | 59.65 | 59.43 | 59.49 | 8631.979 | 4736.983 | yes |
-| 2026-12-28T20:30:00.000Z | 59.49 | 59.5 | 59.23 | 59.26 | 13483.243 | 4437.598 | no |
+| 2026-12-28T20:30:00.000Z | 59.49 | 59.5 | 59.23 | 59.26 | 13529.576 | 4459.261 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=240&interval=1h&endTime=1798490649971
-Captured: 2026-12-28T20:44:10.660Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=240&interval=1h&endTime=1798490696749
+Captured: 2026-12-28T20:44:57.247Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T17:00:00.000Z | 59.14 | 59.29 | 59.02 | 59.16 | 45173.751 | 27325.429 | yes |
 | 2026-12-28T18:00:00.000Z | 59.17 | 59.26 | 58.94 | 59.03 | 55139.19 | 27948.992 | yes |
 | 2026-12-28T19:00:00.000Z | 59.02 | 59.26 | 58.94 | 59.22 | 50985.51 | 23899.737 | yes |
-| 2026-12-28T20:00:00.000Z | 59.23 | 59.65 | 59.22 | 59.26 | 53745.884 | 28452.094 | no |
+| 2026-12-28T20:00:00.000Z | 59.23 | 59.65 | 59.22 | 59.26 | 53792.217 | 28473.757 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=120&interval=4h&endTime=1798490650660
-Captured: 2026-12-28T20:44:11.344Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=120&interval=4h&endTime=1798490697247
+Captured: 2026-12-28T20:44:57.737Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T08:00:00.000Z | 58.49 | 58.94 | 58.36 | 58.55 | 234863.627 | 127229.178 | yes |
 | 2026-12-28T12:00:00.000Z | 58.54 | 59.44 | 58.5 | 58.89 | 292623.514 | 156604.144 | yes |
 | 2026-12-28T16:00:00.000Z | 58.88 | 59.29 | 58.55 | 59.22 | 219608.372 | 119821.101 | yes |
-| 2026-12-28T20:00:00.000Z | 59.23 | 59.65 | 59.22 | 59.25 | 53746.108 | 28452.094 | no |
+| 2026-12-28T20:00:00.000Z | 59.23 | 59.65 | 59.22 | 59.26 | 53792.217 | 28473.757 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=80&interval=1d&endTime=1798490651344
-Captured: 2026-12-28T20:44:11.892Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&limit=80&interval=1d&endTime=1798490697737
+Captured: 2026-12-28T20:44:58.130Z
 Last completed close: 2026-12-28T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-28T00:00:00.000Z
 | 2026-12-25T00:00:00.000Z | 61.22 | 62.69 | 60.6 | 61.38 | 2595195.912 | 1290775.703 | yes |
 | 2026-12-26T00:00:00.000Z | 61.37 | 61.56 | 59.56 | 59.98 | 1641679.737 | 733776.022 | yes |
 | 2026-12-27T00:00:00.000Z | 59.97 | 61.34 | 59.22 | 59.79 | 1570096.237 | 786736.748 | yes |
-| 2026-12-28T00:00:00.000Z | 59.79 | 60.12 | 58.05 | 59.25 | 1611543.026 | 824909.708 | no |
+| 2026-12-28T00:00:00.000Z | 59.79 | 60.12 | 58.05 | 59.26 | 1611589.565 | 824931.801 | no |
 
 Attempts: []

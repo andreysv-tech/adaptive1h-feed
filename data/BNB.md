@@ -1,7 +1,7 @@
 # BNBUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-28T20:44:11.894Z; expires: 2026-12-28T20:46:07.349Z
+Captured: 2026-12-28T20:44:58.137Z; expires: 2026-12-28T20:46:54.739Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,8 +9,8 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=120&interval=1m&endTime=1798490647937
-Captured: 2026-12-28T20:44:08.617Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=120&interval=1m&endTime=1798490695205
+Captured: 2026-12-28T20:44:55.724Z
 Last completed close: 2026-12-28T20:44:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -69,11 +69,11 @@ Last completed close: 2026-12-28T20:44:00.000Z
 | 2026-12-28T20:41:00.000Z | 459.7 | 459.7 | 459.5 | 459.6 | 5.394 | 4.257 | yes |
 | 2026-12-28T20:42:00.000Z | 459.6 | 459.6 | 459.4 | 459.6 | 10.025 | 2.011 | yes |
 | 2026-12-28T20:43:00.000Z | 459.6 | 459.7 | 459.6 | 459.6 | 21.567 | 20.453 | yes |
-| 2026-12-28T20:44:00.000Z | 459.5 | 459.6 | 459.5 | 459.6 | 5.362 | 5.174 | no |
+| 2026-12-28T20:44:00.000Z | 459.5 | 459.7 | 459.5 | 459.7 | 6.094 | 5.694 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=160&interval=5m&endTime=1798490648617
-Captured: 2026-12-28T20:44:09.297Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=160&interval=5m&endTime=1798490695724
+Captured: 2026-12-28T20:44:56.207Z
 Last completed close: 2026-12-28T20:40:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-28T20:40:00.000Z
 | 2026-12-28T20:25:00.000Z | 461.3 | 461.6 | 460.6 | 460.6 | 146.321 | 88.241 | yes |
 | 2026-12-28T20:30:00.000Z | 460.5 | 460.6 | 459.6 | 459.7 | 93.088 | 19.854 | yes |
 | 2026-12-28T20:35:00.000Z | 459.8 | 460.1 | 459.6 | 459.8 | 119.576 | 86.999 | yes |
-| 2026-12-28T20:40:00.000Z | 459.7 | 459.8 | 459.4 | 459.6 | 49.276 | 35.119 | no |
+| 2026-12-28T20:40:00.000Z | 459.7 | 459.8 | 459.4 | 459.7 | 50.008 | 35.639 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=160&interval=15m&endTime=1798490649297
-Captured: 2026-12-28T20:44:09.978Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=160&interval=15m&endTime=1798490696207
+Captured: 2026-12-28T20:44:56.709Z
 Last completed close: 2026-12-28T20:30:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-28T20:30:00.000Z
 | 2026-12-28T19:45:00.000Z | 458.8 | 459.1 | 458.2 | 459 | 323.343 | 104.587 | yes |
 | 2026-12-28T20:00:00.000Z | 459 | 460.8 | 458.9 | 459.9 | 476.864 | 295.425 | yes |
 | 2026-12-28T20:15:00.000Z | 459.9 | 461.6 | 459.7 | 460.6 | 376.243 | 229.082 | yes |
-| 2026-12-28T20:30:00.000Z | 460.5 | 460.6 | 459.4 | 459.6 | 261.94 | 141.972 | no |
+| 2026-12-28T20:30:00.000Z | 460.5 | 460.6 | 459.4 | 459.7 | 262.672 | 142.492 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=240&interval=1h&endTime=1798490649978
-Captured: 2026-12-28T20:44:10.658Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=240&interval=1h&endTime=1798490696709
+Captured: 2026-12-28T20:44:57.236Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T17:00:00.000Z | 459.7 | 460.2 | 458.3 | 459.1 | 1896.166 | 868.743 | yes |
 | 2026-12-28T18:00:00.000Z | 459.1 | 459.6 | 458 | 458.3 | 2323.396 | 792.18 | yes |
 | 2026-12-28T19:00:00.000Z | 458.4 | 459.1 | 457.7 | 459 | 1224.144 | 599.96 | yes |
-| 2026-12-28T20:00:00.000Z | 459 | 461.6 | 458.9 | 459.6 | 1115.047 | 666.479 | no |
+| 2026-12-28T20:00:00.000Z | 459 | 461.6 | 458.9 | 459.7 | 1115.779 | 666.999 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=120&interval=4h&endTime=1798490650658
-Captured: 2026-12-28T20:44:11.343Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=120&interval=4h&endTime=1798490697236
+Captured: 2026-12-28T20:44:57.738Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T08:00:00.000Z | 454 | 457.6 | 453.1 | 454.8 | 11178.291 | 6092.043 | yes |
 | 2026-12-28T12:00:00.000Z | 454.8 | 460.7 | 454.3 | 457.6 | 12310.118 | 6665.492 | yes |
 | 2026-12-28T16:00:00.000Z | 457.6 | 460.2 | 456.8 | 459 | 8652.524 | 3698.557 | yes |
-| 2026-12-28T20:00:00.000Z | 459 | 461.6 | 458.9 | 459.6 | 1115.047 | 666.479 | no |
+| 2026-12-28T20:00:00.000Z | 459 | 461.6 | 458.9 | 459.7 | 1115.779 | 666.999 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=80&interval=1d&endTime=1798490651343
-Captured: 2026-12-28T20:44:11.894Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&limit=80&interval=1d&endTime=1798490697738
+Captured: 2026-12-28T20:44:58.137Z
 Last completed close: 2026-12-28T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-28T00:00:00.000Z
 | 2026-12-25T00:00:00.000Z | 464 | 476 | 462.1 | 467.9 | 84235.202 | 46353.868 | yes |
 | 2026-12-26T00:00:00.000Z | 468 | 468.8 | 458.6 | 467.2 | 51738.432 | 25052.771 | yes |
 | 2026-12-27T00:00:00.000Z | 467.2 | 473 | 461.6 | 464.3 | 56946.826 | 30849.612 | yes |
-| 2026-12-28T00:00:00.000Z | 464.3 | 466.3 | 451.6 | 459.6 | 59434.737 | 30432.776 | no |
+| 2026-12-28T00:00:00.000Z | 464.3 | 466.3 | 451.6 | 459.7 | 59435.566 | 30433.393 | no |
 
 Attempts: []

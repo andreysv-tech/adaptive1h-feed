@@ -1,7 +1,7 @@
 # DOGEUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-28T20:44:12.054Z; expires: 2026-12-28T20:46:07.347Z
+Captured: 2026-12-28T20:44:58.114Z; expires: 2026-12-28T20:46:54.737Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,8 +9,8 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=120&interval=1m&endTime=1798490647936
-Captured: 2026-12-28T20:44:08.620Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=120&interval=1m&endTime=1798490695211
+Captured: 2026-12-28T20:44:55.708Z
 Last completed close: 2026-12-28T20:44:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -69,11 +69,11 @@ Last completed close: 2026-12-28T20:44:00.000Z
 | 2026-12-28T20:41:00.000Z | 0.04706 | 0.04706 | 0.04703 | 0.04703 | 72600 | 2546 | yes |
 | 2026-12-28T20:42:00.000Z | 0.04703 | 0.04704 | 0.04702 | 0.04703 | 59041 | 44658 | yes |
 | 2026-12-28T20:43:00.000Z | 0.04704 | 0.04704 | 0.04702 | 0.04703 | 57988 | 44946 | yes |
-| 2026-12-28T20:44:00.000Z | 0.04703 | 0.04703 | 0.04702 | 0.04702 | 80 | 50 | no |
+| 2026-12-28T20:44:00.000Z | 0.04703 | 0.04705 | 0.04702 | 0.04704 | 143300 | 132931 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=160&interval=5m&endTime=1798490648620
-Captured: 2026-12-28T20:44:09.308Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=160&interval=5m&endTime=1798490695708
+Captured: 2026-12-28T20:44:56.208Z
 Last completed close: 2026-12-28T20:40:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-28T20:40:00.000Z
 | 2026-12-28T20:25:00.000Z | 0.04733 | 0.04736 | 0.04721 | 0.04721 | 1011954 | 581768 | yes |
 | 2026-12-28T20:30:00.000Z | 0.04721 | 0.04721 | 0.04706 | 0.04709 | 978592 | 349757 | yes |
 | 2026-12-28T20:35:00.000Z | 0.04709 | 0.04711 | 0.04703 | 0.04705 | 668555 | 299465 | yes |
-| 2026-12-28T20:40:00.000Z | 0.04704 | 0.04707 | 0.04702 | 0.04702 | 377489 | 201686 | no |
+| 2026-12-28T20:40:00.000Z | 0.04704 | 0.04707 | 0.04702 | 0.04704 | 521224 | 334567 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=160&interval=15m&endTime=1798490649308
-Captured: 2026-12-28T20:44:09.992Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=160&interval=15m&endTime=1798490696208
+Captured: 2026-12-28T20:44:56.707Z
 Last completed close: 2026-12-28T20:30:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-28T20:30:00.000Z
 | 2026-12-28T19:45:00.000Z | 0.047 | 0.04703 | 0.04692 | 0.04698 | 3277993 | 1387887 | yes |
 | 2026-12-28T20:00:00.000Z | 0.04697 | 0.04723 | 0.04697 | 0.04713 | 4524061 | 2737211 | yes |
 | 2026-12-28T20:15:00.000Z | 0.04714 | 0.04736 | 0.04711 | 0.04721 | 3288458 | 1809260 | yes |
-| 2026-12-28T20:30:00.000Z | 0.04721 | 0.04721 | 0.04702 | 0.04702 | 2024636 | 850908 | no |
+| 2026-12-28T20:30:00.000Z | 0.04721 | 0.04721 | 0.04702 | 0.04704 | 2168371 | 983789 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=240&interval=1h&endTime=1798490649992
-Captured: 2026-12-28T20:44:10.686Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=240&interval=1h&endTime=1798490696707
+Captured: 2026-12-28T20:44:57.212Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T17:00:00.000Z | 0.04724 | 0.04733 | 0.04706 | 0.04715 | 7506822 | 4159308 | yes |
 | 2026-12-28T18:00:00.000Z | 0.04715 | 0.04726 | 0.04703 | 0.04709 | 6898958 | 4117080 | yes |
 | 2026-12-28T19:00:00.000Z | 0.0471 | 0.04719 | 0.04692 | 0.04698 | 9468610 | 5342529 | yes |
-| 2026-12-28T20:00:00.000Z | 0.04697 | 0.04736 | 0.04697 | 0.04702 | 9837155 | 5397379 | no |
+| 2026-12-28T20:00:00.000Z | 0.04697 | 0.04736 | 0.04697 | 0.04704 | 9980890 | 5530260 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=120&interval=4h&endTime=1798490650686
-Captured: 2026-12-28T20:44:11.367Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=120&interval=4h&endTime=1798490697212
+Captured: 2026-12-28T20:44:57.720Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T08:00:00.000Z | 0.04705 | 0.04729 | 0.04673 | 0.04695 | 63109602 | 31841323 | yes |
 | 2026-12-28T12:00:00.000Z | 0.04695 | 0.04751 | 0.04689 | 0.04704 | 78888973 | 40353783 | yes |
 | 2026-12-28T16:00:00.000Z | 0.04705 | 0.04733 | 0.04682 | 0.04698 | 34212571 | 19406479 | yes |
-| 2026-12-28T20:00:00.000Z | 0.04697 | 0.04736 | 0.04697 | 0.04702 | 9837374 | 5397479 | no |
+| 2026-12-28T20:00:00.000Z | 0.04697 | 0.04736 | 0.04697 | 0.04704 | 9980890 | 5530260 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=80&interval=1d&endTime=1798490651367
-Captured: 2026-12-28T20:44:12.054Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=DOGEUSDT&limit=80&interval=1d&endTime=1798490697720
+Captured: 2026-12-28T20:44:58.114Z
 Last completed close: 2026-12-28T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-28T00:00:00.000Z
 | 2026-12-25T00:00:00.000Z | 0.05021 | 0.05138 | 0.0496 | 0.05029 | 481155274 | 245003334 | yes |
 | 2026-12-26T00:00:00.000Z | 0.05029 | 0.05042 | 0.04859 | 0.04892 | 300298714 | 143300804 | yes |
 | 2026-12-27T00:00:00.000Z | 0.04892 | 0.0493 | 0.04767 | 0.04804 | 332583847 | 144622624 | yes |
-| 2026-12-28T00:00:00.000Z | 0.04804 | 0.04844 | 0.04668 | 0.04702 | 358350955 | 173256732 | no |
+| 2026-12-28T00:00:00.000Z | 0.04804 | 0.04844 | 0.04668 | 0.04704 | 358494471 | 173389513 | no |
 
 Attempts: []

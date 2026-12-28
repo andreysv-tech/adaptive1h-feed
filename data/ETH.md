@@ -1,7 +1,7 @@
 # ETHUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-28T20:44:11.903Z; expires: 2026-12-28T20:46:07.346Z
+Captured: 2026-12-28T20:44:58.117Z; expires: 2026-12-28T20:46:54.732Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,8 +9,8 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=120&interval=1m&endTime=1798490647936
-Captured: 2026-12-28T20:44:08.615Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=120&interval=1m&endTime=1798490695192
+Captured: 2026-12-28T20:44:55.690Z
 Last completed close: 2026-12-28T20:44:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -69,11 +69,11 @@ Last completed close: 2026-12-28T20:44:00.000Z
 | 2026-12-28T20:41:00.000Z | 1552.66 | 1552.79 | 1551.77 | 1552.33 | 56.106 | 34.7034 | yes |
 | 2026-12-28T20:42:00.000Z | 1552.33 | 1552.72 | 1551.78 | 1552.58 | 72.6371 | 43.9323 | yes |
 | 2026-12-28T20:43:00.000Z | 1552.59 | 1552.9 | 1552.47 | 1552.69 | 29.3594 | 11.6988 | yes |
-| 2026-12-28T20:44:00.000Z | 1552.68 | 1552.83 | 1552.47 | 1552.83 | 12.1395 | 7.5891 | no |
+| 2026-12-28T20:44:00.000Z | 1552.68 | 1553.65 | 1552.47 | 1553.65 | 52.2531 | 34.7856 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=160&interval=5m&endTime=1798490648615
-Captured: 2026-12-28T20:44:09.293Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=160&interval=5m&endTime=1798490695690
+Captured: 2026-12-28T20:44:56.212Z
 Last completed close: 2026-12-28T20:40:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-28T20:40:00.000Z
 | 2026-12-28T20:25:00.000Z | 1558.18 | 1558.88 | 1555.28 | 1555.28 | 649.2729 | 470.8286 | yes |
 | 2026-12-28T20:30:00.000Z | 1555.27 | 1555.27 | 1550.45 | 1551.87 | 799.2635 | 266.1177 | yes |
 | 2026-12-28T20:35:00.000Z | 1551.88 | 1554.24 | 1551.28 | 1552.88 | 566.3079 | 240.5597 | yes |
-| 2026-12-28T20:40:00.000Z | 1552.87 | 1553.04 | 1551.77 | 1552.83 | 207.95 | 120.4731 | no |
+| 2026-12-28T20:40:00.000Z | 1552.87 | 1553.66 | 1551.77 | 1553.66 | 254.7381 | 154.3441 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=160&interval=15m&endTime=1798490649293
-Captured: 2026-12-28T20:44:09.975Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=160&interval=15m&endTime=1798490696212
+Captured: 2026-12-28T20:44:56.711Z
 Last completed close: 2026-12-28T20:30:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-28T20:30:00.000Z
 | 2026-12-28T19:45:00.000Z | 1548.17 | 1551.17 | 1545.42 | 1549.99 | 3059.4016 | 1825.6675 | yes |
 | 2026-12-28T20:00:00.000Z | 1549.99 | 1556.7 | 1549.6 | 1553.06 | 2561.3192 | 1476.4441 | yes |
 | 2026-12-28T20:15:00.000Z | 1553.06 | 1558.88 | 1552.2 | 1555.28 | 1703.0622 | 1221.0547 | yes |
-| 2026-12-28T20:30:00.000Z | 1555.27 | 1555.27 | 1550.45 | 1552.83 | 1573.5214 | 627.1505 | no |
+| 2026-12-28T20:30:00.000Z | 1555.27 | 1555.27 | 1550.45 | 1553.66 | 1620.3095 | 661.0215 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=240&interval=1h&endTime=1798490649975
-Captured: 2026-12-28T20:44:10.661Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=240&interval=1h&endTime=1798490696711
+Captured: 2026-12-28T20:44:57.214Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T17:00:00.000Z | 1548.07 | 1549.12 | 1542.18 | 1544.17 | 6010.0447 | 3687.5504 | yes |
 | 2026-12-28T18:00:00.000Z | 1544.18 | 1546.24 | 1539.42 | 1541.66 | 5075.6702 | 2484.6461 | yes |
 | 2026-12-28T19:00:00.000Z | 1541.66 | 1551.17 | 1540.09 | 1549.99 | 10149.3519 | 5967.8695 | yes |
-| 2026-12-28T20:00:00.000Z | 1549.99 | 1558.88 | 1549.6 | 1552.83 | 5838.1648 | 3324.6493 | no |
+| 2026-12-28T20:00:00.000Z | 1549.99 | 1558.88 | 1549.6 | 1553.66 | 5884.8202 | 3358.6496 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=120&interval=4h&endTime=1798490650661
-Captured: 2026-12-28T20:44:11.354Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=120&interval=4h&endTime=1798490697214
+Captured: 2026-12-28T20:44:57.717Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T08:00:00.000Z | 1531.21 | 1543.24 | 1527.61 | 1528.95 | 39149.1861 | 19046.8131 | yes |
 | 2026-12-28T12:00:00.000Z | 1528.95 | 1553.33 | 1528.23 | 1541.23 | 43753.8692 | 22785.4475 | yes |
 | 2026-12-28T16:00:00.000Z | 1541.23 | 1551.17 | 1532.27 | 1549.99 | 29210.9352 | 16485.7121 | yes |
-| 2026-12-28T20:00:00.000Z | 1549.99 | 1558.88 | 1549.6 | 1552.83 | 5838.4379 | 3324.6493 | no |
+| 2026-12-28T20:00:00.000Z | 1549.99 | 1558.88 | 1549.6 | 1553.66 | 5884.8202 | 3358.6496 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=80&interval=1d&endTime=1798490651354
-Captured: 2026-12-28T20:44:11.903Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&limit=80&interval=1d&endTime=1798490697717
+Captured: 2026-12-28T20:44:58.116Z
 Last completed close: 2026-12-28T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-28T00:00:00.000Z
 | 2026-12-25T00:00:00.000Z | 1560.91 | 1625.73 | 1555.47 | 1589.23 | 325899.5472 | 163957.9372 | yes |
 | 2026-12-26T00:00:00.000Z | 1589.22 | 1594.13 | 1552.07 | 1579.52 | 202856.8695 | 94699.6442 | yes |
 | 2026-12-27T00:00:00.000Z | 1579.51 | 1617.99 | 1566.92 | 1578.97 | 196592.4161 | 96951.5554 | yes |
-| 2026-12-28T00:00:00.000Z | 1578.97 | 1583.89 | 1521.8 | 1552.84 | 217667.7847 | 105479.3265 | no |
+| 2026-12-28T00:00:00.000Z | 1578.97 | 1583.89 | 1521.8 | 1553.66 | 217713.7096 | 105513.3197 | no |
 
 Attempts: []

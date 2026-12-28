@@ -1,7 +1,7 @@
 # XRPUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-28T20:44:11.902Z; expires: 2026-12-28T20:46:07.347Z
+Captured: 2026-12-28T20:44:58.115Z; expires: 2026-12-28T20:46:54.733Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,8 +9,8 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=120&interval=1m&endTime=1798490647939
-Captured: 2026-12-28T20:44:08.614Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=120&interval=1m&endTime=1798490695211
+Captured: 2026-12-28T20:44:55.728Z
 Last completed close: 2026-12-28T20:44:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -69,11 +69,11 @@ Last completed close: 2026-12-28T20:44:00.000Z
 | 2026-12-28T20:41:00.000Z | 0.7641 | 0.7642 | 0.7637 | 0.7639 | 11729.2 | 7351.7 | yes |
 | 2026-12-28T20:42:00.000Z | 0.764 | 0.764 | 0.7636 | 0.7638 | 17096.9 | 12716.9 | yes |
 | 2026-12-28T20:43:00.000Z | 0.7638 | 0.7639 | 0.7637 | 0.7637 | 11623.1 | 6513 | yes |
-| 2026-12-28T20:44:00.000Z | 0.7638 | 0.7638 | 0.7637 | 0.7637 | 1215.9 | 311.1 | no |
+| 2026-12-28T20:44:00.000Z | 0.7638 | 0.7641 | 0.7636 | 0.7639 | 11858.1 | 7266.8 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=160&interval=5m&endTime=1798490648614
-Captured: 2026-12-28T20:44:09.295Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=160&interval=5m&endTime=1798490695728
+Captured: 2026-12-28T20:44:56.240Z
 Last completed close: 2026-12-28T20:40:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-28T20:40:00.000Z
 | 2026-12-28T20:25:00.000Z | 0.7677 | 0.768 | 0.7659 | 0.7659 | 168237.1 | 75359 | yes |
 | 2026-12-28T20:30:00.000Z | 0.7659 | 0.766 | 0.7635 | 0.7642 | 161366.9 | 82051.6 | yes |
 | 2026-12-28T20:35:00.000Z | 0.7641 | 0.7648 | 0.7641 | 0.7643 | 111672 | 85906.3 | yes |
-| 2026-12-28T20:40:00.000Z | 0.7642 | 0.7642 | 0.7636 | 0.7637 | 78826.2 | 38149.6 | no |
+| 2026-12-28T20:40:00.000Z | 0.7642 | 0.7642 | 0.7636 | 0.7639 | 89468.4 | 45105.3 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=160&interval=15m&endTime=1798490649295
-Captured: 2026-12-28T20:44:09.976Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=160&interval=15m&endTime=1798490696240
+Captured: 2026-12-28T20:44:56.737Z
 Last completed close: 2026-12-28T20:30:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-28T20:30:00.000Z
 | 2026-12-28T19:45:00.000Z | 0.7615 | 0.7635 | 0.7603 | 0.7629 | 433201.7 | 226285.6 | yes |
 | 2026-12-28T20:00:00.000Z | 0.7629 | 0.7665 | 0.7628 | 0.7652 | 886100.8 | 563666.9 | yes |
 | 2026-12-28T20:15:00.000Z | 0.7652 | 0.768 | 0.7648 | 0.7659 | 637271.6 | 365747.8 | yes |
-| 2026-12-28T20:30:00.000Z | 0.7659 | 0.766 | 0.7635 | 0.7637 | 351871.6 | 206114 | no |
+| 2026-12-28T20:30:00.000Z | 0.7659 | 0.766 | 0.7635 | 0.7639 | 362507.3 | 213063.2 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=240&interval=1h&endTime=1798490649976
-Captured: 2026-12-28T20:44:10.666Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=240&interval=1h&endTime=1798490696737
+Captured: 2026-12-28T20:44:57.217Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T17:00:00.000Z | 0.7616 | 0.7622 | 0.7588 | 0.7611 | 2289857.6 | 1117669.9 | yes |
 | 2026-12-28T18:00:00.000Z | 0.7611 | 0.7643 | 0.7607 | 0.7623 | 2628208.7 | 1708322.8 | yes |
 | 2026-12-28T19:00:00.000Z | 0.7624 | 0.7635 | 0.7603 | 0.7629 | 1920155.7 | 1196967.6 | yes |
-| 2026-12-28T20:00:00.000Z | 0.7629 | 0.768 | 0.7628 | 0.7637 | 1875270.3 | 1135538.7 | no |
+| 2026-12-28T20:00:00.000Z | 0.7629 | 0.768 | 0.7628 | 0.7639 | 1885879.7 | 1142477.9 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=120&interval=4h&endTime=1798490650666
-Captured: 2026-12-28T20:44:11.353Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=120&interval=4h&endTime=1798490697217
+Captured: 2026-12-28T20:44:57.718Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T08:00:00.000Z | 0.7678 | 0.7716 | 0.7642 | 0.7653 | 13835785.8 | 7151853.6 | yes |
 | 2026-12-28T12:00:00.000Z | 0.7654 | 0.7714 | 0.7592 | 0.7605 | 23050764.8 | 13452284.2 | yes |
 | 2026-12-28T16:00:00.000Z | 0.7604 | 0.7643 | 0.7556 | 0.7629 | 15344899 | 8764939.8 | yes |
-| 2026-12-28T20:00:00.000Z | 0.7629 | 0.768 | 0.7628 | 0.7637 | 1875270.3 | 1135538.7 | no |
+| 2026-12-28T20:00:00.000Z | 0.7629 | 0.768 | 0.7628 | 0.7639 | 1885879.7 | 1142477.9 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=80&interval=1d&endTime=1798490651353
-Captured: 2026-12-28T20:44:11.902Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&limit=80&interval=1d&endTime=1798490697718
+Captured: 2026-12-28T20:44:58.115Z
 Last completed close: 2026-12-28T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-28T00:00:00.000Z
 | 2026-12-25T00:00:00.000Z | 0.8111 | 0.8329 | 0.8056 | 0.8191 | 91441760.8 | 42095625.7 | yes |
 | 2026-12-26T00:00:00.000Z | 0.819 | 0.8215 | 0.7982 | 0.8047 | 54655731.1 | 28295728.4 | yes |
 | 2026-12-27T00:00:00.000Z | 0.8047 | 0.8106 | 0.7855 | 0.7895 | 51128340.3 | 24377313.9 | yes |
-| 2026-12-28T00:00:00.000Z | 0.7895 | 0.7931 | 0.7556 | 0.7636 | 83514996.8 | 45972636.8 | no |
+| 2026-12-28T00:00:00.000Z | 0.7895 | 0.7931 | 0.7556 | 0.7639 | 83524737.7 | 45979576 | no |
 
 Attempts: []

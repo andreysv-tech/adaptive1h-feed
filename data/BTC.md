@@ -1,7 +1,7 @@
 # BTCUSDT — public candles
 
 Status: OK; exchange: Binance
-Captured: 2026-12-28T20:44:11.897Z; expires: 2026-12-28T20:46:07.346Z
+Captured: 2026-12-28T20:44:58.123Z; expires: 2026-12-28T20:46:54.731Z
 Source: https://data-api.binance.vision
 Available fields: open_ms, open_utc, close_ms, open, high, low, close, volume, quote_volume, complete, taker_buy_base, trades
 Unavailable fields: 
@@ -9,8 +9,8 @@ Unavailable fields:
 Public data only. No forecasts. Exchange prices may differ.
 
 ## 1m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=120&interval=1m&endTime=1798490647936
-Captured: 2026-12-28T20:44:08.618Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=120&interval=1m&endTime=1798490695201
+Captured: 2026-12-28T20:44:55.701Z
 Last completed close: 2026-12-28T20:44:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -69,11 +69,11 @@ Last completed close: 2026-12-28T20:44:00.000Z
 | 2026-12-28T20:41:00.000Z | 48614.02 | 48623.63 | 48588.24 | 48607.76 | 5.0935 | 2.73831 | yes |
 | 2026-12-28T20:42:00.000Z | 48607.76 | 48613.62 | 48594.65 | 48612.41 | 6.0944 | 3.76483 | yes |
 | 2026-12-28T20:43:00.000Z | 48613.16 | 48624.66 | 48613.16 | 48618.73 | 5.35179 | 2.14127 | yes |
-| 2026-12-28T20:44:00.000Z | 48618.73 | 48618.73 | 48612.34 | 48612.35 | 1.00714 | 0.01097 | no |
+| 2026-12-28T20:44:00.000Z | 48618.73 | 48640.41 | 48612.34 | 48640.27 | 5.43779 | 3.90078 | no |
 
 ## 5m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=160&interval=5m&endTime=1798490648618
-Captured: 2026-12-28T20:44:09.299Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=160&interval=5m&endTime=1798490695701
+Captured: 2026-12-28T20:44:56.203Z
 Last completed close: 2026-12-28T20:40:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -132,11 +132,11 @@ Last completed close: 2026-12-28T20:40:00.000Z
 | 2026-12-28T20:25:00.000Z | 48781.05 | 48796 | 48718.86 | 48723.97 | 312.54283 | 112.10084 | yes |
 | 2026-12-28T20:30:00.000Z | 48723.97 | 48723.97 | 48583.32 | 48624.39 | 195.00387 | 115.73565 | yes |
 | 2026-12-28T20:35:00.000Z | 48624.39 | 48669.96 | 48609.39 | 48621.23 | 150.867 | 102.8164 | yes |
-| 2026-12-28T20:40:00.000Z | 48621.24 | 48624.66 | 48588.24 | 48612.35 | 23.29841 | 11.46665 | no |
+| 2026-12-28T20:40:00.000Z | 48621.24 | 48640.41 | 48588.24 | 48640.27 | 27.84752 | 15.47492 | no |
 
 ## 15m — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=160&interval=15m&endTime=1798490649299
-Captured: 2026-12-28T20:44:09.984Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=160&interval=15m&endTime=1798490696203
+Captured: 2026-12-28T20:44:56.723Z
 Last completed close: 2026-12-28T20:30:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -195,11 +195,11 @@ Last completed close: 2026-12-28T20:30:00.000Z
 | 2026-12-28T19:45:00.000Z | 48543.73 | 48615.54 | 48479.4 | 48593.23 | 183.14461 | 110.84846 | yes |
 | 2026-12-28T20:00:00.000Z | 48593.22 | 48771.87 | 48587.58 | 48693.96 | 423.90106 | 199.80272 | yes |
 | 2026-12-28T20:15:00.000Z | 48693.96 | 48796 | 48665.81 | 48723.97 | 562.62839 | 246.23224 | yes |
-| 2026-12-28T20:30:00.000Z | 48723.97 | 48723.97 | 48583.32 | 48612.35 | 369.17264 | 230.02206 | no |
+| 2026-12-28T20:30:00.000Z | 48723.97 | 48723.97 | 48583.32 | 48640.27 | 373.71839 | 234.02697 | no |
 
 ## 1h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=240&interval=1h&endTime=1798490649984
-Captured: 2026-12-28T20:44:10.667Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=240&interval=1h&endTime=1798490696723
+Captured: 2026-12-28T20:44:57.223Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -258,11 +258,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T17:00:00.000Z | 48649.68 | 48696.11 | 48548.27 | 48609.29 | 414.54443 | 226.34733 | yes |
 | 2026-12-28T18:00:00.000Z | 48609.29 | 48646.74 | 48381.45 | 48463.52 | 407.06766 | 172.58968 | yes |
 | 2026-12-28T19:00:00.000Z | 48463.52 | 48615.54 | 48425.99 | 48593.23 | 560.47267 | 287.14827 | yes |
-| 2026-12-28T20:00:00.000Z | 48593.22 | 48796 | 48583.32 | 48612.35 | 1355.7034 | 676.05811 | no |
+| 2026-12-28T20:00:00.000Z | 48593.22 | 48796 | 48583.32 | 48640.27 | 1360.24784 | 680.06193 | no |
 
 ## 4h — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=120&interval=4h&endTime=1798490650667
-Captured: 2026-12-28T20:44:11.345Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=120&interval=4h&endTime=1798490697223
+Captured: 2026-12-28T20:44:57.725Z
 Last completed close: 2026-12-28T20:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -321,11 +321,11 @@ Last completed close: 2026-12-28T20:00:00.000Z
 | 2026-12-28T08:00:00.000Z | 48008.23 | 48454.92 | 47919.3 | 48152.4 | 2272.22964 | 1218.49126 | yes |
 | 2026-12-28T12:00:00.000Z | 48152.41 | 48957.08 | 48109.1 | 48553.92 | 3515.89888 | 1768.41027 | yes |
 | 2026-12-28T16:00:00.000Z | 48553.91 | 48696.11 | 48210 | 48593.23 | 1955.69472 | 997.33632 | yes |
-| 2026-12-28T20:00:00.000Z | 48593.22 | 48796 | 48583.32 | 48612.35 | 1355.7034 | 676.05811 | no |
+| 2026-12-28T20:00:00.000Z | 48593.22 | 48796 | 48583.32 | 48640.27 | 1360.24784 | 680.06193 | no |
 
 ## 1d — OK
-Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=80&interval=1d&endTime=1798490651345
-Captured: 2026-12-28T20:44:11.897Z
+Source: https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&limit=80&interval=1d&endTime=1798490697725
+Captured: 2026-12-28T20:44:58.123Z
 Last completed close: 2026-12-28T00:00:00.000Z
 
 | Open UTC | O | H | L | C | Volume | Taker buy | Closed? |
@@ -384,6 +384,6 @@ Last completed close: 2026-12-28T00:00:00.000Z
 | 2026-12-25T00:00:00.000Z | 49212.94 | 50704.68 | 49100 | 49907.12 | 23880.16485 | 12409.07628 | yes |
 | 2026-12-26T00:00:00.000Z | 49907.11 | 50143.45 | 48688 | 49345.75 | 14972.66079 | 7100.35387 | yes |
 | 2026-12-27T00:00:00.000Z | 49346.4 | 50419.29 | 48915.44 | 49282.2 | 15196.66303 | 7473.20326 | yes |
-| 2026-12-28T00:00:00.000Z | 49282.2 | 49442.39 | 47676.34 | 48612.35 | 16460.56712 | 7756.01328 | no |
+| 2026-12-28T00:00:00.000Z | 49282.2 | 49442.39 | 47676.34 | 48640.27 | 16465.11156 | 7760.0171 | no |
 
 Attempts: []
